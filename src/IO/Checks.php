@@ -9,6 +9,7 @@ use JMS\Serializer\Annotation as Serializer;
 /**
  * @Serializer\ExclusionPolicy("ALL")
  */
+#[Serializer\ExclusionPolicy(policy: 'ALL')]
 class Checks
 {
 	/**
@@ -19,6 +20,10 @@ class Checks
 	 * @Serializer\Type("array<prgTW\HealthchecksBundle\IO\Check>")
 	 * @Serializer\Accessor(getter="getChecks")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'checks')]
+	#[Serializer\Type(name: 'array<prgTW\HealthchecksBundle\IO\Check>')]
+	#[Serializer\Accessor(getter: 'getChecks')]
 	protected $checks;
 
 	/**

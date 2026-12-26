@@ -22,7 +22,7 @@ class PingCommand extends Command
 	}
 
 	/** {@inheritdoc} */
-	protected function configure()
+	protected function configure(): void
 	{
 		parent::configure();
 		$this->setName('healthchecks:ping');
@@ -31,7 +31,7 @@ class PingCommand extends Command
 	}
 
 	/** {@inheritdoc} */
-	protected function execute(InputInterface $input, OutputInterface $output)
+	protected function execute(InputInterface $input, OutputInterface $output): int
 	{
 		$checks = $input->getArgument('check');
 		$this->api->pingMany($checks);

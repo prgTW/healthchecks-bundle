@@ -26,18 +26,18 @@
         }
     },
     "require": {
-        "php": "^7.0 || ~8.1",
-        "symfony/config": "^5.4 || ^6.4",
-        "symfony/console": "^5.4 || ^6.4",
-        "symfony/http-kernel": "^5.4 || ^6.4",
-        "symfony/dependency-injection": "^5.4 || ^6.4",
-        "symfony/process": "^5.4 || ^6.4",
-        "symfony/options-resolver": "^5.4 || ^6.4",
-        "symfony/yaml": "^5.4 || ^6.4",
+        "php": "^7.2.5 || ~8.1",
+        "symfony/config": "^5.4 || ^6.4 || ^7.4",
+        "symfony/console": "^5.4 || ^6.4 || ^7.4",
+        "symfony/http-kernel": "^5.4 || ^6.4 || ^7.4",
+        "symfony/dependency-injection": "^5.4 || ^6.4 || ^7.4",
+        "symfony/process": "^5.4 || ^6.4 || ^7.4",
+        "symfony/options-resolver": "^5.4 || ^6.4 || ^7.4",
+        "symfony/yaml": "^5.4 || ^6.4 || ^7.4",
         "jms/serializer": "^1.6 || ^2.0 || ^3.0",
         "php-http/httplug": "^1.0 || ^2.0",
         "php-http/message-factory": "^1.0",
-        "php-http/discovery": "^1.5.1",
+        "php-http/discovery": "^1.11",
         "psr/http-message-implementation": "^1.0",
         "php-http/client-implementation": "^1.0",
         "guzzlehttp/psr7": "^1.7 || ^2.0",
@@ -53,8 +53,8 @@
         "doctrine/annotations": "^1.13 || ^2.0",
         "nyholm/psr7": "^1.4",
         "php-http/message": "^1.5",
-        "php-http/mock-client": "^1.4",
-        "symfony/framework-bundle": "^5.4 || ^6.4"
+        "php-http/mock-client": "^1.5",
+        "symfony/framework-bundle": "^5.4 || ^6.4 || ^7.4"
     },
     "scripts": {
         "test": [

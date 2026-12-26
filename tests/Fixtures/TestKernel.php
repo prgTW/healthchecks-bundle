@@ -43,11 +43,14 @@ class TestKernel extends Kernel
 	{
 		$loader->load(function (ContainerBuilder $container) {
 			$container->loadFromExtension('framework', [
-				'secret'      => 'test',
-				'test'        => true,
-				// IO\Check and IO\Checks carry JMS serializer docblock annotations
-				'annotations' => ['enabled' => true],
+				'secret' => 'test',
+				'test'   => true,
 			]);
+			if (Kernel::MAJOR_VERSION < 7)
+			{
+				// Before Symfony 7, IO\Check and IO\Checks can be read from their docblock annotations
+				$container->loadFromExtension('framework', ['annotations' => ['enabled' => true]]);
+			}
 			$container->loadFromExtension($this->bundleAlias, [
 				'api'    => [
 					'clients'  => ['example' => self::API_KEY],
