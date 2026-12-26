@@ -24,7 +24,7 @@ class DoCommand extends Command
 	}
 
 	/** {@inheritdoc} */
-	protected function configure()
+	protected function configure(): void
 	{
 		parent::configure();
 		$this->setName('healthchecks:do');
@@ -33,7 +33,7 @@ class DoCommand extends Command
 		$this->setDescription('Perform operation on check(s)');
 	}
 
-	protected function initialize(InputInterface $input, OutputInterface $output)
+	protected function initialize(InputInterface $input, OutputInterface $output): void
 	{
 		parent::initialize($input, $output);
 
@@ -48,7 +48,7 @@ class DoCommand extends Command
 	}
 
 	/** {@inheritdoc} */
-	protected function execute(InputInterface $input, OutputInterface $output)
+	protected function execute(InputInterface $input, OutputInterface $output): int
 	{
 		$op     = $input->getArgument('op');
 		$checks = $input->getArgument('check');

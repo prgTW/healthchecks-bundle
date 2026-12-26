@@ -9,6 +9,7 @@ use JMS\Serializer\Annotation as Serializer;
 /**
  * @Serializer\ExclusionPolicy("ALL")
  */
+#[Serializer\ExclusionPolicy(policy: 'ALL')]
 class Check
 {
 	/**
@@ -19,6 +20,10 @@ class Check
 	 * @Serializer\Type("DateTimeImmutable<'Y-m-d\TH:i:sO'>")
 	 * @Serializer\Accessor(getter="getLastPing")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'last_ping')]
+	#[Serializer\Type(name: "DateTimeImmutable<'Y-m-d\\TH:i:sO'>")]
+	#[Serializer\Accessor(getter: 'getLastPing')]
 	protected $lastPing = null;
 
 	/**
@@ -29,6 +34,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getPingUrl")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'ping_url')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getPingUrl')]
 	protected $pingUrl;
 
 	/**
@@ -39,6 +48,10 @@ class Check
 	 * @Serializer\Type("DateTimeImmutable<'Y-m-d\TH:i:sO'>")
 	 * @Serializer\Accessor(getter="getNextPing")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'next_ping')]
+	#[Serializer\Type(name: "DateTimeImmutable<'Y-m-d\\TH:i:sO'>")]
+	#[Serializer\Accessor(getter: 'getNextPing')]
 	protected $nextPing = null;
 
 	/**
@@ -49,6 +62,10 @@ class Check
 	 * @Serializer\Type("integer")
 	 * @Serializer\Accessor(getter="getGrace")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'grace')]
+	#[Serializer\Type(name: 'integer')]
+	#[Serializer\Accessor(getter: 'getGrace')]
 	protected $grace;
 
 	/**
@@ -59,6 +76,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getName")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'name')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getName')]
 	protected $name;
 
 	/**
@@ -69,6 +90,10 @@ class Check
 	 * @Serializer\Type("integer")
 	 * @Serializer\Accessor(getter="getNPings")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'n_pings')]
+	#[Serializer\Type(name: 'integer')]
+	#[Serializer\Accessor(getter: 'getNPings')]
 	protected $nPings;
 
 	/**
@@ -79,6 +104,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getTags")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'tags')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getTags')]
 	protected $tags;
 
 	/**
@@ -89,6 +118,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getPauseUrl")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'pause_url')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getPauseUrl')]
 	protected $pauseUrl;
 
 	/**
@@ -99,6 +132,10 @@ class Check
 	 * @Serializer\Type("integer")
 	 * @Serializer\Accessor(getter="getTimeout")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'timeout')]
+	#[Serializer\Type(name: 'integer')]
+	#[Serializer\Accessor(getter: 'getTimeout')]
 	protected $timeout;
 
 	/**
@@ -109,6 +146,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getTz")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'tz')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getTz')]
 	protected $tz;
 
 	/**
@@ -119,6 +160,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getSchedule")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'schedule')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getSchedule')]
 	protected $schedule;
 
 	/**
@@ -129,6 +174,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getStatus")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'status')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getStatus')]
 	protected $status;
 
 	/**
@@ -139,6 +188,10 @@ class Check
 	 * @Serializer\Type("string")
 	 * @Serializer\Accessor(getter="getUpdateUrl")
 	 */
+	#[Serializer\Expose]
+	#[Serializer\SerializedName(name: 'update_url')]
+	#[Serializer\Type(name: 'string')]
+	#[Serializer\Accessor(getter: 'getUpdateUrl')]
 	protected $updateUrl;
 
 	/**
